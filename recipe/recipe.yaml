@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pychum
-  version: "1.4.3"
+  version: "1.4.5"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pychum/pychum-${{ version }}.tar.gz
-  sha256: a632fc9b50542cff43bf3213108927943ddcd718430c91c61282b27fbcb78977
+  sha256: 9f89a4fac631a956ee48397a64cce3727c0e6540cefb356706297be52f027740
 
 build:
   noarch: python
